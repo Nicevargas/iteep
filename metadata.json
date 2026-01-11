@@ -1,0 +1,7 @@
+{
+  "name": "Escola de Profetas - Gestão Acadêmica",
+  "description": "Um sistema completo de gestão acadêmica para escolas teológicas, incluindo dashboard de alunos, controle financeiro, frequência e grade curricular.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
